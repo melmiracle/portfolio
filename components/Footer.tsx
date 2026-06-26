@@ -19,13 +19,12 @@ export default function Footer() {
           {/* Brand + tagline */}
           <div>
             <div className="flex items-center gap-2 text-gray-900 dark:text-white font-bold text-base mb-2">
-              <div className="w-7 h-7 rounded-lg bg-indigo-600 flex items-center justify-center">
+              <div className="w-7 h-7 rounded-lg bg-indigo-600 flex items-center justify-center flex-shrink-0">
                 <Code2 size={14} className="text-white" />
-              </div>
-              Emil<span className="text-indigo-400">.dev</span>
+              </div><span>Emil<span className="text-indigo-400">.dev</span></span>
             </div>
             <p className="text-xs text-gray-600 max-w-xs">
-              Software Developer & Automation Specialist based in Valenzuela City, PH.
+              Software Developer & AI Automation Specialist based in Valenzuela City, PH.
             </p>
           </div>
 
@@ -69,7 +68,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-5 pt-4 border-t border-gray-200 dark:border-white/5 text-xs text-gray-400 dark:text-gray-700 text-center">
-          © {new Date().getFullYear()} Emil M. Betana. All rights reserved.
+          © {new Date().getFullYear()} Emil.dev. All rights reserved.
         </div>
       </div>
     </footer>

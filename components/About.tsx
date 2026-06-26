@@ -56,8 +56,8 @@ export default function About() {
               EB
             </div>
 
-            <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-1">Emil M. Betana</h3>
-            <p className="text-sm font-medium text-indigo-500 mb-5">Software Developer & Automation Specialist</p>
+            <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-1">EMIL BETANA</h3>
+            <p className="text-sm font-medium text-indigo-500 mb-5">Software Developer & AI Automation Specialist</p>
 
             <p className="text-gray-600 dark:text-gray-400 text-sm leading-loose mb-7">
               {data.summary}
