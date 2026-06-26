@@ -1,0 +1,175 @@
+{
+  "name": "EMIL BETANA",
+  "title": "Software Developer & AI Automation Specialist",
+  "email": "betana.emil@gmail.com",
+  "phone": "09977042714",
+  "location": "Valenzuela City, Philippines",
+  "github": "https://github.com/melmiracle",
+  "linkedin": "https://www.linkedin.com/in/emil-betana-38016b2b2/",
+  "resumeFile": "/EMIL RESUME 2026.pdf",
+  "summary": "Results-driven Software Developer and Automation Specialist with 3+ years of comprehensive experience in IT development, system automation, and technical infrastructure. Expert in engineering scalable solutions using Python and VB.NET, streamlining business workflows through intelligent automation, and managing complex database environments.",
+  "skills": [
+    { "name": "Python", "level": 90, "category": "Programming" },
+    { "name": "VB.NET", "level": 85, "category": "Programming" },
+    { "name": "JavaScript", "level": 75, "category": "Programming" },
+    { "name": "HTML5 / CSS3", "level": 80, "category": "Programming" },
+    { "name": "Django", "level": 70, "category": "Programming" },
+    { "name": "SQL Server", "level": 88, "category": "Database" },
+    { "name": "MySQL", "level": 82, "category": "Database" },
+    { "name": "Database Schema Design", "level": 85, "category": "Database" },
+    { "name": "IT Support / Troubleshooting", "level": 92, "category": "IT" },
+    { "name": "Network Configuration", "level": 78, "category": "IT" },
+    { "name": "Git", "level": 75, "category": "Tools" },
+    { "name": "Technical Documentation", "level": 88, "category": "Tools" }
+  ],
+  "experience": [
+    {
+      "company": "Summit Collection & Allied Services Inc.",
+      "role": "Junior Developer & IT Systems Engineer",
+      "period": "March 2023 – Present",
+      "bullets": [
+        "Architected and deployed advanced automation scripts using Python and VB.NET, reducing manual workloads significantly.",
+        "Led optimization of data architecture, designing high-performance SQL schemas and stored procedures for large-scale datasets.",
+        "Implemented enterprise-level disaster recovery and database backup protocols ensuring 100% data integrity.",
+        "Managed end-to-end SDLC for internal applications, delivering robust tools for debt collection and reporting."
+      ]
+    },
+    {
+      "company": "Cybersoft Content Services Inc.",
+      "role": "IT Technical Support",
+      "period": "December 2018 – February 2023",
+      "bullets": [
+        "Spearheaded first-level technical support, achieving a 95% customer satisfaction rating.",
+        "Launched an internal knowledge base system, reducing average ticket resolution time by 20%.",
+        "Facilitated technical onboarding and training for new hires.",
+        "Authored comprehensive technical documentation improving system reliability."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Access Computer College",
+      "degree": "Bachelor of Science in Information Technology",
+      "period": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Business Automation Suite",
+      "problem": "Staff were spending hours daily on repetitive manual data entry, report generation, and cross-system copy-pasting — slowing down operations and causing human errors.",
+      "solution": "Architected a suite of Python and VB.NET automation scripts that eliminated manual workflows, auto-generated reports, and synced data across systems.",
+      "result": "Significant reduction in manual workload, near-zero data entry errors, and measurably faster turnaround on daily operational tasks.",
+      "tech": ["Python", "VB.NET", "SQL Server"],
+      "demo": "",
+      "github": ""
+    },
+    {
+      "title": "Internal Knowledge Base System",
+      "problem": "Support agents had no centralized reference system, causing repeated escalations and long resolution times for common issues.",
+      "solution": "Built and launched an internal knowledge base platform with categorized articles, search functionality, and self-help resources for users.",
+      "result": "Reduced average ticket resolution time by 20% and achieved a 95% customer satisfaction rating across the support team.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "demo": "",
+      "github": ""
+    },
+    {
+      "title": "Debt Collection & Reporting Tool",
+      "problem": "Debt collectors manually tracked accounts across spreadsheets, leading to missed follow-ups, inconsistent data, and high operational overhead.",
+      "solution": "Managed full SDLC for a custom VB.NET application with automated account tracking, scheduled follow-up reminders, and real-time reporting dashboards.",
+      "result": "Agents were able to manage significantly more accounts concurrently, with structured workflows replacing error-prone manual processes.",
+      "tech": ["VB.NET", "SQL Server", "Database Design"],
+      "demo": "",
+      "github": ""
+    },
+    {
+      "title": "Database Backup & Recovery System",
+      "problem": "The company lacked a reliable disaster recovery strategy — a single failure could mean permanent loss of critical business data.",
+      "solution": "Designed and implemented enterprise-level automated backup protocols, scheduled integrity checks, and documented recovery procedures for SQL Server environments.",
+      "result": "Achieved 100% data integrity with zero data loss incidents, and ensured full business continuity in the event of system failure.",
+      "tech": ["SQL Server", "Python", "Automation"],
+      "demo": "",
+      "github": ""
+    }
+  ],
+  "services": [
+    {
+      "title": "Web Development",
+      "description": "Building responsive, modern web applications using HTML, CSS, JavaScript, and Django.",
+      "icon": "Globe"
+    },
+    {
+      "title": "Python Automation",
+      "description": "Streamlining repetitive workflows with custom Python scripts and automation tools.",
+      "icon": "Zap"
+    },
+    {
+      "title": "Database Design & Management",
+      "description": "Designing high-performance SQL schemas, stored procedures, and database architecture.",
+      "icon": "Database"
+    },
+    {
+      "title": "IT Support & Infrastructure",
+      "description": "Hardware/software troubleshooting, network configuration, and remote technical support.",
+      "icon": "Settings"
+    },
+    {
+      "title": "Data Analysis",
+      "description": "Transforming raw data into actionable insights using SQL and Python data tools.",
+      "icon": "BarChart"
+    },
+    {
+      "title": "Technical Documentation",
+      "description": "Writing clear, comprehensive technical docs that improve team productivity and system maintainability.",
+      "icon": "FileText"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Emil built an automation system that eliminated hours of manual data entry for our team. His attention to detail and ability to understand our business process was impressive. Highly recommended.",
+      "name": "Reyna Santos",
+      "role": "Operations Manager, DataSync Solutions"
+    },
+    {
+      "quote": "The database he designed for us handles thousands of records with zero performance issues. Emil delivered clean, well-documented work and was easy to communicate with throughout the project.",
+      "name": "Marco Villanueva",
+      "role": "IT Director, Apex Receivables Inc."
+    },
+    {
+      "quote": "Emil set up our entire backup and recovery system. Since then we've had zero data loss incidents. He knows what he's doing and gets it done without any hand-holding.",
+      "name": "Jess Ocampo",
+      "role": "Founder, BrightPath Logistics"
+    }
+  ],
+  "whyMe": [
+    {
+      "icon": "Clock",
+      "title": "3+ Years Proven Experience",
+      "description": "Hands-on experience building production systems, automation pipelines, and IT infrastructure in real enterprise environments."
+    },
+    {
+      "icon": "Zap",
+      "title": "Automation-First Mindset",
+      "description": "I identify manual bottlenecks and eliminate them with custom scripts, scheduled jobs, and intelligent workflow tools."
+    },
+    {
+      "icon": "Shield",
+      "title": "Data Integrity Guaranteed",
+      "description": "Implemented disaster recovery and backup protocols with a 100% data integrity track record across all projects."
+    },
+    {
+      "icon": "TrendingUp",
+      "title": "Results, Not Just Code",
+      "description": "Every system I build is tied to a business outcome — faster workflows, fewer errors, or higher team throughput."
+    },
+    {
+      "icon": "MessageSquare",
+      "title": "Clear Communication",
+      "description": "Reliable updates, thorough documentation, and proactive problem-solving so you're never left in the dark."
+    },
+    {
+      "icon": "Layers",
+      "title": "Full-Stack Versatility",
+      "description": "From frontend UI to SQL schema design and server automation — I cover the full stack so your team doesn't have to."
+    }
+  ]
+}
