@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
-import { Download, ArrowRight, ArrowDown } from "lucide-react";
+import { ArrowRight, ArrowDown } from "lucide-react";
+import Link from "next/link";
 import { GithubIcon, LinkedinIcon } from "@/components/SocialIcons";
 import data from "@/data/portfolio.json";
 
@@ -57,9 +58,9 @@ export default function Hero() {
           {...fade(0.3)}
           className="mt-5 text-lg sm:text-xl font-medium text-gray-500 dark:text-gray-400 max-w-xl mx-auto"
         >
-          Software Developer &amp; Automation Specialist —{" "}
+          Software Developer &amp; AI Automation Specialist —{" "}
           <span className="text-gray-800 dark:text-gray-200 font-semibold">
-            Python · VB.NET · SQL · Django
+            Python · Javascript · REACT · VB.NET · SQL · Django
           </span>
         </motion.p>
 
@@ -68,24 +69,17 @@ export default function Hero() {
           {...fade(0.4)}
           className="mt-4 text-base text-gray-500 dark:text-gray-500 max-w-2xl mx-auto leading-relaxed"
         >
-          3+ years building scalable automation systems, high-performance databases, and enterprise-level IT infrastructure in Valenzuela City, Philippines.
+          5+ years building scalable automation systems, high-performance databases, and enterprise-level IT infrastructure in Valenzuela City, Philippines.
         </motion.p>
 
         {/* CTAs */}
         <motion.div {...fade(0.5)} className="mt-8 flex flex-wrap gap-3 justify-center">
-          <a
-            href="#contact"
+          <Link
+            href="/contact"
             className="inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-6 py-3 rounded-xl transition-all hover:scale-[1.02] shadow-lg shadow-indigo-500/25"
           >
             Hire Me <ArrowRight size={16} />
-          </a>
-          <a
-            href="/EMIL RESUME 2026.pdf"
-            download
-            className="inline-flex items-center gap-2 bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 hover:border-indigo-400 dark:hover:border-indigo-500 text-gray-800 dark:text-gray-200 font-semibold px-6 py-3 rounded-xl transition-all hover:scale-[1.02]"
-          >
-            <Download size={16} /> Resume
-          </a>
+          </Link>
           <a
             href={data.github}
             target="_blank"
@@ -112,7 +106,7 @@ export default function Hero() {
           className="mt-14 inline-flex items-center divide-x divide-gray-200 dark:divide-white/10 bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 rounded-2xl overflow-hidden shadow-sm"
         >
           {[
-            { value: "3+", label: "Years Exp." },
+            { value: "5+", label: "Years Exp." },
             { value: "95%", label: "Satisfaction" },
             { value: "100%", label: "Data Integrity" },
           ].map((s) => (
@@ -125,16 +119,15 @@ export default function Hero() {
       </div>
 
       {/* Scroll cue */}
-      <motion.a
-        href="#about"
+      <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1.4 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1.5 text-gray-400 hover:text-indigo-500 transition-colors"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1.5 text-gray-400"
       >
         <span className="text-[11px] tracking-widest uppercase">Scroll</span>
         <ArrowDown size={14} className="animate-bounce" />
-      </motion.a>
+      </motion.div>
     </section>
   );
 }

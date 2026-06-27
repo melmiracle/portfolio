@@ -5,8 +5,6 @@ import { MapPin, Mail, Phone } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/SocialIcons";
 import data from "@/data/portfolio.json";
 
-const categories = ["Programming", "Database", "IT", "Tools"];
-
 const sectionFade = {
   hidden: { opacity: 0, y: 28 },
   show: (i: number) => ({
@@ -20,58 +18,52 @@ export default function About() {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-60px" });
 
-  const grouped = categories.map((cat) => ({
-    cat,
-    skills: data.skills.filter((s) => s.category === cat),
-  }));
-
   return (
-    <section id="about" className="py-28 px-5 bg-white dark:bg-gray-950">
-      <div className="max-w-6xl mx-auto" ref={ref}>
-        {/* Label + heading */}
+    <section id="about" className="py-24 px-5 bg-white dark:bg-gray-950">
+      <div className="max-w-4xl mx-auto" ref={ref}>
         <motion.div
           variants={sectionFade}
           custom={0}
           initial="hidden"
           animate={inView ? "show" : "hidden"}
-          className="mb-16"
+          className="mb-12"
         >
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-500 mb-2">About</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-500 mb-2"></p>
           <h2 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white">
-            Passionate about building <br className="hidden sm:block" />
+            Passionate about building{" "}
             <span className="gradient-text">things that work.</span>
           </h2>
         </motion.div>
 
-        <div className="grid lg:grid-cols-[1fr_1.1fr] gap-16 items-start">
-          {/* Left — Bio card */}
-          <motion.div
-            variants={sectionFade}
-            custom={1}
-            initial="hidden"
-            animate={inView ? "show" : "hidden"}
-          >
-            {/* Avatar */}
-            <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-indigo-500 via-violet-500 to-pink-500 flex items-center justify-center text-white text-2xl font-black mb-6 shadow-xl shadow-indigo-500/20">
-              EB
-            </div>
+        <motion.div
+          variants={sectionFade}
+          custom={1}
+          initial="hidden"
+          animate={inView ? "show" : "hidden"}
+          className="flex flex-col sm:flex-row gap-8 items-start"
+        >
+          {/* Avatar */}
+          <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-indigo-500 via-violet-500 to-pink-500 flex items-center justify-center text-white text-2xl font-black shadow-xl shadow-indigo-500/20 flex-shrink-0">
+            EB
+          </div>
 
-            <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-1">EMIL BETANA</h3>
-            <p className="text-sm font-medium text-indigo-500 mb-5">Software Developer & AI Automation Specialist</p>
+          <div className="flex-1">
+            <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-1">Emil M. Betana</h3>
+            <p className="text-sm font-medium text-indigo-500 mb-4">Software Developer &amp; AI Automation Specialist</p>
 
-            <p className="text-gray-600 dark:text-gray-400 text-sm leading-loose mb-7">
+            <p className="text-gray-600 dark:text-gray-400 text-sm leading-loose mb-6">
               {data.summary}
             </p>
 
             {/* Contact list */}
-            <div className="space-y-3 mb-7">
+            <div className="flex flex-wrap gap-4 mb-6 text-sm text-gray-600 dark:text-gray-400">
               {[
-                { icon: <MapPin size={15} />, value: data.location },
-                { icon: <Mail size={15} />, value: data.email, href: `mailto:${data.email}` },
-                { icon: <Phone size={15} />, value: data.phone, href: `tel:${data.phone}` },
+                { icon: <MapPin size={14} />, value: data.location },
+                { icon: <Mail size={14} />, value: data.email, href: `mailto:${data.email}` },
+                { icon: <Phone size={14} />, value: data.phone, href: `tel:${data.phone}` },
               ].map((item) => (
-                <div key={item.value} className="flex items-center gap-3 text-sm text-gray-600 dark:text-gray-400">
-                  <span className="text-indigo-500 flex-shrink-0">{item.icon}</span>
+                <div key={item.value} className="flex items-center gap-1.5">
+                  <span className="text-indigo-500">{item.icon}</span>
                   {item.href ? (
                     <a href={item.href} className="hover:text-indigo-500 transition-colors">{item.value}</a>
                   ) : (
@@ -100,44 +92,8 @@ export default function About() {
                 <LinkedinIcon size={15} /> LinkedIn
               </a>
             </div>
-          </motion.div>
-
-          {/* Right — Skills */}
-          <motion.div
-            variants={sectionFade}
-            custom={2}
-            initial="hidden"
-            animate={inView ? "show" : "hidden"}
-            className="space-y-7"
-          >
-            {grouped.map(({ cat, skills }) => (
-              <div key={cat}>
-                <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-indigo-500 mb-3">{cat}</p>
-                <div className="space-y-3">
-                  {skills.map((skill, i) => (
-                    <div key={skill.name}>
-                      <div className="flex justify-between items-center mb-1.5">
-                        <span className="text-sm font-medium text-gray-800 dark:text-gray-200">{skill.name}</span>
-                        <span className="text-xs font-semibold text-gray-400 dark:text-gray-500 tabular-nums">{skill.level}%</span>
-                      </div>
-                      <div className="h-1.5 bg-gray-100 dark:bg-white/5 rounded-full overflow-hidden">
-                        <motion.div
-                          className="h-full rounded-full"
-                          style={{
-                            background: `linear-gradient(90deg, #6366f1, #a855f7)`,
-                          }}
-                          initial={{ width: 0 }}
-                          animate={inView ? { width: `${skill.level}%` } : {}}
-                          transition={{ duration: 0.9, delay: 0.3 + i * 0.06, ease: "easeOut" as const }}
-                        />
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </motion.div>
-        </div>
+          </div>
+        </motion.div>
       </div>
     </section>
   );

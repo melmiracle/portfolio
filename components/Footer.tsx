@@ -1,14 +1,14 @@
 import { GithubIcon, LinkedinIcon } from "@/components/SocialIcons";
 import { Mail, Code2 } from "lucide-react";
+import Link from "next/link";
 import data from "@/data/portfolio.json";
 
 const navLinks = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Resume", href: "#resume" },
-  { label: "Projects", href: "#projects" },
-  { label: "Services", href: "#services" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "/" },
+  { label: "Resume", href: "/resume" },
+  { label: "Projects", href: "/projects" },
+  { label: "Services", href: "/services" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export default function Footer() {
@@ -31,9 +31,9 @@ export default function Footer() {
           {/* Nav */}
           <nav className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-gray-500 dark:text-gray-500">
             {navLinks.map((l) => (
-              <a key={l.href} href={l.href} className="hover:text-gray-900 dark:hover:text-white transition-colors">
+              <Link key={l.href} href={l.href} className="hover:text-gray-900 dark:hover:text-white transition-colors">
                 {l.label}
-              </a>
+              </Link>
             ))}
           </nav>
 

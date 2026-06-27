@@ -1,13 +1,29 @@
 "use client";
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { Download, Briefcase, GraduationCap } from "lucide-react";
+import { Download, Briefcase, GraduationCap, Code2 } from "lucide-react";
+import Link from "next/link";
 import data from "@/data/portfolio.json";
 
 const fade = (i = 0) => ({
   hidden: { opacity: 0, y: 24 },
   show: { opacity: 1, y: 0, transition: { duration: 0.55, delay: i * 0.12, ease: "easeOut" as const } },
 });
+
+const skillGroups = [
+  {
+    label: "Programming",
+    skills: ["Python", "VB.NET", "JavaScript", "HTML5 / CSS3", "Django"],
+  },
+  {
+    label: "Database",
+    skills: ["SQL Server", "MySQL", "Database Schema Design", "Stored Procedures"],
+  },
+  {
+    label: "IT & Tools",
+    skills: ["Hardware / Software Troubleshooting", "Network Configuration", "Remote Support", "Git", "Technical Documentation"],
+  },
+];
 
 export default function Resume() {
   const ref = useRef(null);
@@ -33,7 +49,8 @@ export default function Resume() {
           </div>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-12">
+        {/* Experience + Education */}
+        <div className="grid md:grid-cols-2 gap-12 mb-16">
           {/* Experience */}
           <motion.div variants={fade(1)} initial="hidden" animate={inView ? "show" : "hidden"}>
             <div className="flex items-center gap-2.5 mb-8">
@@ -102,14 +119,50 @@ export default function Resume() {
               <p className="text-sm font-bold text-gray-900 dark:text-white mb-1">🏆 Certifications</p>
               <p className="text-xs text-gray-500 dark:text-gray-500 leading-relaxed">
                 No certifications listed yet.{" "}
-                <a href="#contact" className="text-indigo-500 hover:underline">
+                <Link href="/contact" className="text-indigo-500 hover:underline">
                   Get in touch
-                </a>{" "}
+                </Link>{" "}
                 to learn more about qualifications.
               </p>
             </div>
           </motion.div>
         </div>
+
+        {/* Skills */}
+        <motion.div variants={fade(2)} initial="hidden" animate={inView ? "show" : "hidden"}>
+          <div className="flex items-center gap-2.5 mb-8">
+            <div className="w-8 h-8 rounded-lg bg-pink-500/10 flex items-center justify-center">
+              <Code2 size={16} className="text-pink-500" />
+            </div>
+            <h3 className="font-bold text-gray-900 dark:text-white">Technical Skills</h3>
+          </div>
+
+          <div className="grid sm:grid-cols-3 gap-5">
+            {skillGroups.map((group, i) => (
+              <motion.div
+                key={group.label}
+                variants={fade(2.2 + i * 0.1)}
+                initial="hidden"
+                animate={inView ? "show" : "hidden"}
+                className="bg-white dark:bg-white/3 border border-gray-100 dark:border-white/6 rounded-2xl p-5"
+              >
+                <p className="text-[10px] font-black uppercase tracking-[0.18em] text-indigo-500 mb-4">
+                  {group.label}
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {group.skills.map((skill) => (
+                    <span
+                      key={skill}
+                      className="text-xs font-medium bg-gray-50 dark:bg-white/5 border border-gray-200 dark:border-white/8 text-gray-700 dark:text-gray-300 px-3 py-1 rounded-full"
+                    >
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </motion.div>
       </div>
     </section>
   );

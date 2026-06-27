@@ -4,6 +4,7 @@ import { useRef } from "react";
 import {
   Clock, Zap, Shield, TrendingUp, MessageSquare, Layers,
 } from "lucide-react";
+import Link from "next/link";
 import data from "@/data/portfolio.json";
 
 const iconMap: Record<string, React.ReactNode> = {
@@ -84,12 +85,12 @@ export default function WhyMe() {
               Let&apos;s discuss your project — I typically reply within 24 hours.
             </p>
           </div>
-          <a
-            href="#contact"
+          <Link
+            href="/contact"
             className="flex-shrink-0 inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm px-5 py-2.5 rounded-xl transition-all shadow-lg shadow-indigo-500/20 hover:scale-[1.02]"
           >
             Get in Touch →
-          </a>
+          </Link>
         </motion.div>
       </div>
     </section>

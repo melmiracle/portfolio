@@ -2,6 +2,7 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Globe, Zap, Database, Settings, BarChart2, FileText } from "lucide-react";
+import Link from "next/link";
 import data from "@/data/portfolio.json";
 
 const iconMap: Record<string, React.ReactNode> = {
@@ -62,12 +63,12 @@ export default function Services() {
               <p className="text-sm text-gray-500 dark:text-gray-400 leading-relaxed mb-4">
                 {svc.description}
               </p>
-              <a
-                href="#contact"
+              <Link
+                href="/contact"
                 className="text-xs font-semibold text-indigo-500 hover:underline"
               >
                 Contact for quote →
-              </a>
+              </Link>
             </motion.div>
           ))}
         </div>
