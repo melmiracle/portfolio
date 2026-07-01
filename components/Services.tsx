@@ -37,38 +37,59 @@ export default function Services() {
           transition={{ duration: 0.55 }}
           className="mb-14"
         >
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-500 mb-2">Services</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-500 mb-2">Capabilities</p>
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <h2 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white">
-              What I <span className="gradient-text">Offer</span>
+              AI Automation &amp; Full-Stack{" "}
+              <span className="gradient-text">Development Services</span>
             </h2>
           </div>
         </motion.div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {data.services.map((svc, i) => (
             <motion.div
               key={svc.title}
               initial={{ opacity: 0, y: 24 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: i * 0.08, ease: "easeOut" as const }}
-              className="group bg-white dark:bg-white/3 border border-gray-100 dark:border-white/6 rounded-2xl p-6 hover:shadow-xl hover:shadow-indigo-500/5 hover:border-indigo-200 dark:hover:border-indigo-500/20 transition-all duration-300"
+              className="group bg-white dark:bg-white/3 border border-gray-100 dark:border-white/6 rounded-2xl overflow-hidden hover:shadow-xl hover:shadow-indigo-500/5 hover:border-indigo-200 dark:hover:border-indigo-500/20 transition-all duration-300"
             >
-              {/* Icon with gradient */}
-              <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${gradients[i % gradients.length]} flex items-center justify-center text-white mb-5 shadow-md group-hover:scale-110 transition-transform duration-300`}>
-                {iconMap[svc.icon] ?? <Globe size={20} />}
+              <div className="p-6 flex flex-col gap-4">
+                {/* Icon */}
+                <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${gradients[i % gradients.length]} flex items-center justify-center text-white shadow-md group-hover:scale-110 transition-transform duration-300`}>
+                  {iconMap[svc.icon] ?? <Globe size={20} />}
+                </div>
+
+                <h3 className="font-bold text-gray-900 dark:text-white text-base">{svc.title}</h3>
+
+                {/* Problem */}
+                <div>
+                  <p className="text-[10px] font-black uppercase tracking-widest text-rose-500 dark:text-rose-400 mb-1">Problem</p>
+                  <p className="text-sm text-gray-500 dark:text-gray-400 leading-relaxed">{svc.problem}</p>
+                </div>
+
+                {/* Solution */}
+                <div>
+                  <p className="text-[10px] font-black uppercase tracking-widest text-indigo-500 dark:text-indigo-400 mb-1">Solution</p>
+                  <p className="text-sm text-gray-500 dark:text-gray-400 leading-relaxed">{svc.solution}</p>
+                </div>
+
+                {/* Outcome */}
+                <div className="bg-emerald-50 dark:bg-emerald-500/8 rounded-xl px-4 py-3">
+                  <p className="text-[10px] font-black uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-1">Outcome</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">{svc.outcome}</p>
+                </div>
               </div>
 
-              <h3 className="font-bold text-gray-900 dark:text-white text-sm mb-2">{svc.title}</h3>
-              <p className="text-sm text-gray-500 dark:text-gray-400 leading-relaxed mb-4">
-                {svc.description}
-              </p>
-              <Link
-                href="/contact"
-                className="text-xs font-semibold text-indigo-500 hover:underline"
-              >
-                Contact for quote →
-              </Link>
+              <div className="px-6 pb-5">
+                <Link
+                  href="/contact"
+                  className="text-xs font-semibold text-indigo-500 hover:underline inline-flex items-center gap-1"
+                >
+                  Contact for quote →
+                </Link>
+              </div>
             </motion.div>
           ))}
         </div>

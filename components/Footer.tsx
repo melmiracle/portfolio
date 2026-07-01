@@ -4,10 +4,8 @@ import Link from "next/link";
 import data from "@/data/portfolio.json";
 
 const navLinks = [
-  { label: "About", href: "/" },
+  { label: "About", href: "/about" },
   { label: "Resume", href: "/resume" },
-  { label: "Projects", href: "/projects" },
-  { label: "Services", href: "/services" },
   { label: "Contact", href: "/contact" },
 ];
 

@@ -21,7 +21,6 @@ export default function Hero() {
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-indigo-500/10 dark:bg-indigo-500/8 rounded-full blur-[120px]" />
         <div className="absolute bottom-0 right-0 w-[600px] h-[400px] bg-violet-500/8 dark:bg-violet-500/6 rounded-full blur-[100px]" />
-        {/* Grid */}
         <div
           className="absolute inset-0 opacity-[0.025] dark:opacity-[0.04]"
           style={{
@@ -49,36 +48,39 @@ export default function Hero() {
           {...fade(0.2)}
           className="text-5xl sm:text-7xl font-black tracking-tight text-gray-900 dark:text-white leading-[1.05]"
         >
-          Hi, I&apos;m{" "}
-          <span className="gradient-text">Emil Betana</span>
+          Emil Betana.
         </motion.h1>
-
-        {/* Sub-title */}
         <motion.p
-          {...fade(0.3)}
-          className="mt-5 text-lg sm:text-xl font-medium text-gray-500 dark:text-gray-400 max-w-xl mx-auto"
+          {...fade(0.25)}
+          className="text-xl sm:text-2xl font-bold text-gray-600 dark:text-gray-400 mt-3 max-w-2xl mx-auto"
         >
           Software Developer &amp; AI Automation Specialist —{" "}
-          <span className="text-gray-800 dark:text-gray-200 font-semibold">
-            Python · Javascript · REACT · VB.NET · SQL · Django
+          <span className="text-indigo-600 dark:text-indigo-400">
+            Helping Businesses Automate Operations &amp; Build Custom Web Applications
           </span>
         </motion.p>
 
         {/* Description */}
         <motion.p
-          {...fade(0.4)}
-          className="mt-4 text-base text-gray-500 dark:text-gray-500 max-w-2xl mx-auto leading-relaxed"
+          {...fade(0.3)}
+          className="mt-5 text-base text-gray-500 dark:text-gray-500 max-w-2xl mx-auto leading-relaxed"
         >
-          5+ years building scalable automation systems, high-performance databases, and enterprise-level IT infrastructure in Valenzuela City, Philippines.
+          I build automated systems that reclaim your team&apos;s time — so you can focus on growth, not spreadsheets.
         </motion.p>
 
         {/* CTAs */}
-        <motion.div {...fade(0.5)} className="mt-8 flex flex-wrap gap-3 justify-center">
+        <motion.div {...fade(0.4)} className="mt-8 flex flex-wrap gap-3 justify-center">
           <Link
             href="/contact"
             className="inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-6 py-3 rounded-xl transition-all hover:scale-[1.02] shadow-lg shadow-indigo-500/25"
           >
-            Hire Me <ArrowRight size={16} />
+            Book Free Consultation <ArrowRight size={16} />
+          </Link>
+          <Link
+            href="/about"
+            className="inline-flex items-center gap-2 bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 hover:border-indigo-400 dark:hover:border-indigo-500 text-gray-700 dark:text-gray-300 font-semibold px-6 py-3 rounded-xl transition-all hover:scale-[1.02]"
+          >
+            View Case Studies
           </Link>
           <a
             href={data.github}
@@ -102,15 +104,17 @@ export default function Hero() {
 
         {/* Stats row */}
         <motion.div
-          {...fade(0.6)}
-          className="mt-14 inline-flex items-center divide-x divide-gray-200 dark:divide-white/10 bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 rounded-2xl overflow-hidden shadow-sm"
+          {...fade(0.5)}
+          className="mt-14 inline-flex flex-wrap items-center justify-center divide-x divide-gray-200 dark:divide-white/10 bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 rounded-2xl overflow-hidden shadow-sm"
         >
           {[
-            { value: "5+", label: "Years Exp." },
-            { value: "95%", label: "Satisfaction" },
+            { value: "5+", label: "Years Experience" },
+            { value: "35%", label: "Higher Recovery Rates" },
+            { value: "20%", label: "Faster Support" },
+            { value: "15+ hrs/wk", label: "Saved Per Team" },
             { value: "100%", label: "Data Integrity" },
           ].map((s) => (
-            <div key={s.label} className="px-6 py-4 text-center">
+            <div key={s.label} className="px-5 py-4 text-center">
               <p className="text-xl font-black text-indigo-600 dark:text-indigo-400">{s.value}</p>
               <p className="text-xs text-gray-500 dark:text-gray-500 mt-0.5 whitespace-nowrap">{s.label}</p>
             </div>

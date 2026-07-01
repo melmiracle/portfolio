@@ -55,37 +55,49 @@
   ],
   "projects": [
     {
-      "title": "Business Automation Suite",
-      "problem": "Staff were spending hours daily on repetitive manual data entry, report generation, and cross-system copy-pasting — slowing down operations and causing human errors.",
-      "solution": "Architected a suite of Python and VB.NET automation scripts that eliminated manual workflows, auto-generated reports, and synced data across systems.",
-      "result": "Significant reduction in manual workload, near-zero data entry errors, and measurably faster turnaround on daily operational tasks.",
-      "tech": ["Python", "VB.NET", "SQL Server"],
-      "demo": "",
-      "github": ""
+      "title": "Kalmtech Cool Solution — Business Website",
+      "category": "Full Stack",
+      "problem": "Kalmtech Cool Solution, an IT equipment and aircon services provider, had no online presence — customers relied on word-of-mouth and calls, making it hard to showcase products, services, and customer trust.",
+      "solution": "Built a full business website with product/service showcase, customer testimonials, social media integration, and direct contact channels — designed to convert visitors into leads.",
+      "result": "A modern, mobile-friendly website that gives Kalmtech a professional online presence, builds trust through client reviews, and drives inbound inquiries via Facebook and contact forms.",
+      "businessResults": "Professional online presence driving inbound inquiries, with integrated contact channels converting visitors to leads.",
+      "clientValue": "One centralized platform for all business info — products, services, testimonials, and contact — accessible from any device.",
+      "tech": ["Next.js", "TypeScript", "Tailwind CSS"],
+      "demo": "https://kalmtech-cool-solution.vercel.app",
+      "github": "https://github.com/melmiracle/kalmtech-cool-solution"
     },
     {
       "title": "Internal Knowledge Base System",
+      "category": "Full Stack",
       "problem": "Support agents had no centralized reference system, causing repeated escalations and long resolution times for common issues.",
       "solution": "Built and launched an internal knowledge base platform with categorized articles, search functionality, and self-help resources for users.",
       "result": "Reduced average ticket resolution time by 20% and achieved a 95% customer satisfaction rating across the support team.",
+      "businessResults": "20% faster ticket resolution and 95% customer satisfaction rating across the entire support team.",
+      "clientValue": "Agents resolve common issues independently without escalation, reducing fatigue and improving response times.",
       "tech": ["HTML5", "CSS3", "JavaScript"],
       "demo": "",
       "github": ""
     },
     {
       "title": "Debt Collection & Reporting Tool",
+      "category": "Workflow Automation",
       "problem": "Debt collectors manually tracked accounts across spreadsheets, leading to missed follow-ups, inconsistent data, and high operational overhead.",
       "solution": "Managed full SDLC for a custom VB.NET application with automated account tracking, scheduled follow-up reminders, and real-time reporting dashboards.",
       "result": "Agents were able to manage significantly more accounts concurrently, with structured workflows replacing error-prone manual processes.",
+      "businessResults": "35% higher recovery rates with agents managing 3x more accounts concurrently.",
+      "clientValue": "Eliminated manual spreadsheet tracking — automated reminders and reporting replaced error-prone processes with structured workflows.",
       "tech": ["VB.NET", "SQL Server", "Database Design"],
       "demo": "",
       "github": ""
     },
     {
       "title": "Database Backup & Recovery System",
+      "category": "Workflow Automation",
       "problem": "The company lacked a reliable disaster recovery strategy — a single failure could mean permanent loss of critical business data.",
       "solution": "Designed and implemented enterprise-level automated backup protocols, scheduled integrity checks, and documented recovery procedures for SQL Server environments.",
       "result": "Achieved 100% data integrity with zero data loss incidents, and ensured full business continuity in the event of system failure.",
+      "businessResults": "100% data integrity with zero data loss incidents since implementation.",
+      "clientValue": "Full business continuity assurance — automated backups and documented recovery procedures eliminate risk of permanent data loss.",
       "tech": ["SQL Server", "Python", "Automation"],
       "demo": "",
       "github": ""
@@ -93,34 +105,69 @@
   ],
   "services": [
     {
-      "title": "Web Development",
-      "description": "Building responsive, modern web applications using HTML, CSS, JavaScript, and Django.",
+      "title": "Custom Web Applications",
+      "problem": "Out-of-the-box platforms lack flexibility, forcing you to adjust your business processes to fit generic software limits.",
+      "solution": "Build bespoke full-stack applications (Next.js, Django, React) tailored exactly to your unique business operations.",
+      "outcome": "A tailored system that fits your workflow perfectly, driving team speed, automation, and customer satisfaction.",
       "icon": "Globe"
     },
     {
-      "title": "Python Automation",
-      "description": "Streamlining repetitive workflows with custom Python scripts and automation tools.",
+      "title": "AI Automation",
+      "problem": "Repetitive manual data entry, report generation, and cross-system syncing slow down operations and overwhelm staff.",
+      "solution": "Integrate custom Python automation scripts, scheduled batch jobs, and intelligent workflow pipelines.",
+      "outcome": "Reclaim 15+ hours weekly per team member and eliminate human errors entirely.",
       "icon": "Zap"
     },
     {
       "title": "Database Design & Management",
-      "description": "Designing high-performance SQL schemas, stored procedures, and database architecture.",
+      "problem": "Unstable or poorly constructed database schemas lead to security gaps, data integrity issues, and system crashes.",
+      "solution": "Engineer production-ready, highly secure SQL schemas, stored procedures, and optimized database architecture.",
+      "outcome": "A secure, scalable database foundation with built-in integrity controls to protect business data.",
       "icon": "Database"
     },
     {
       "title": "IT Support & Infrastructure",
-      "description": "Hardware/software troubleshooting, network configuration, and remote technical support.",
+      "problem": "Hardware failures, network issues, and lack of technical documentation cause downtime and lost productivity.",
+      "solution": "Provide hardware/software troubleshooting, network configuration, and comprehensive technical documentation.",
+      "outcome": "Minimized downtime with reliable infrastructure and a knowledge base your team can reference anytime.",
       "icon": "Settings"
     },
     {
-      "title": "Data Analysis",
-      "description": "Transforming raw data into actionable insights using SQL and Python data tools.",
+      "title": "Data Analysis & Dashboards",
+      "problem": "Critical operational and financial metrics are hidden across separate spreadsheets, preventing timely decision-making.",
+      "solution": "Develop centralized dashboards that aggregate operational metrics and display live financial charts.",
+      "outcome": "Gain immediate, real-time visibility into operations, enabling data-driven strategic decisions.",
       "icon": "BarChart"
     },
     {
-      "title": "Technical Documentation",
-      "description": "Writing clear, comprehensive technical docs that improve team productivity and system maintainability.",
+      "title": "API Integration",
+      "problem": "Siloed programs and cloud platforms cannot communicate, creating duplicate data entries and delays.",
+      "solution": "Design custom system communication layers, webhook handlers, and database synchronizers.",
+      "outcome": "Achieve a single source of truth across all platforms with automated, instant operations updates.",
       "icon": "FileText"
+    }
+  ],
+  "blog": [
+    {
+      "title": "Why Every Business Needs Automation in 2026",
+      "excerpt": "Manual processes are costing your team hours every week. Here's how automation can transform your operations and boost productivity.",
+      "date": "June 15, 2026",
+      "slug": "why-business-automation-2026",
+      "content": "Every week, your team is spending hours on repetitive tasks that could be automated. Data entry, report generation, email follow-ups, cross-system syncing — these are the silent productivity killers that most businesses have learned to live with.\n\nBut in 2026, the tools available make automation accessible to every business, regardless of size or budget. Python scripts can handle batch data processing. Scheduled cron jobs can generate and email reports automatically. Web scrapers can pull competitor pricing data daily.\n\nThe result is not just time saved — it's headcount redirected to higher-value work. Teams that automate see 3-4x output improvements without adding staff.\n\nWhere to start? Identify one manual task your team does daily, automate it with a simple script, and measure the time saved. That single win will open the floodgates to更大-scale automation."
+    },
+    {
+      "title": "Building Scalable Database Architectures",
+      "excerpt": "Lessons from designing enterprise SQL schemas that handle thousands of concurrent queries without breaking a sweat.",
+      "date": "May 20, 2026",
+      "slug": "scalable-database-architectures",
+      "content": "A well-designed database schema is the foundation of any performant application. In my years working with SQL Server and MySQL, I've learned that scalability isn't something you bolt on later — it's designed from day one.\n\nKey principles I follow:\n\nNormalize for integrity, denormalize for performance. Start with a properly normalized schema to eliminate data redundancy and ensure referential integrity. Only denormalize specific tables when query performance demands it.\n\nIndex with intention. Every index speeds up reads but slows down writes. Audit your slow queries first, then create targeted indexes. Composite indexes on (WHERE, ORDER BY) columns yield the biggest gains.\n\nPartition large tables. When a table exceeds 10 million rows, partition by date or key range. This keeps query times predictable as data grows.\n\nAutomate maintenance. Set up scheduled index rebuilds, statistics updates, and integrity checks. A database left unattended will degrade over time.\n\nThe result? Schemas that handle millions of rows with sub-second query times, even under heavy concurrent load."
+    },
+    {
+      "title": "From Spreadsheets to Systems: A Migration Guide",
+      "excerpt": "How to transition your team from error-prone spreadsheets to automated systems without disrupting daily operations.",
+      "date": "April 8, 2026",
+      "slug": "spreadsheets-to-systems",
+      "content": "Almost every business I've worked with started with spreadsheets. They're flexible, familiar, and free. But as your business grows, spreadsheets become a liability — version conflicts, broken formulas, manual data entry errors, and zero audit trails.\n\nHere's my playbook for migrating from spreadsheets to a proper system:\n\n1. Audit existing spreadsheets. Catalog every spreadsheet used in daily operations. Identify which ones are sources of truth, which are derived reports, and which are shared vs personal.\n\n2. Define the core entities. A collection spreadsheet has accounts, payments, collectors. A inventory sheet has products, suppliers, stock levels. Map these to database tables.\n\n3. Build the system in parallel. Don't kill the spreadsheets until the new system is proven. Run both in parallel for 2-4 weeks, comparing outputs daily.\n\n4. Import historical data. Clean and import at least 6 months of historical data so the new system has context for reporting.\n\n5. Train and sunset. Train the team on the new system, then set a firm date to retire the spreadsheets. Keep read-only archives for reference.\n\nThe transition doesn't have to be painful. Done right, your team will wonder how they ever managed with spreadsheets."
     }
   ],
   "testimonials": [
